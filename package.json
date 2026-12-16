@@ -1,0 +1,43 @@
+{
+  "name": "fair-split",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Feature flags and A/B experiments that refuse to declare a winner they cannot back up.",
+  "scripts": {
+    "dev": "npm run build && node src/server/main.ts",
+    "start": "node src/server/main.ts",
+    "build": "vite build",
+    "typecheck": "tsc -p tsconfig.json",
+    "lint": "oxlint src test e2e",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "peeking": "node src/cli/peeking.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "overrides": {
+    "playwright-core": "1.65.2"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.13",
+    "hono": "^5.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "fast-check": "^4.11.0",
+    "oxlint": "^1.98.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
